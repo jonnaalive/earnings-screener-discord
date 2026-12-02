@@ -22,5 +22,59 @@
     "name": "B.O.S. Better Online Solutions Ltd.",
     "pass_count": 3,
     "date": "2026-11-30"
+  },
+  {
+    "ticker": "AMBR",
+    "name": "Amber International Holding Limited",
+    "pass_count": 3,
+    "date": "2026-12-02"
+  },
+  {
+    "ticker": "BOX",
+    "name": "Box, Inc.",
+    "pass_count": 3,
+    "date": "2026-12-02"
+  },
+  {
+    "ticker": "MDB",
+    "name": "MongoDB, Inc.",
+    "pass_count": 3,
+    "date": "2026-12-02"
+  },
+  {
+    "ticker": "MRVL",
+    "name": "Marvell Technology, Inc.",
+    "pass_count": 3,
+    "date": "2026-12-02"
+  },
+  {
+    "ticker": "OKTA",
+    "name": "Okta, Inc.",
+    "pass_count": 3,
+    "date": "2026-12-02"
+  },
+  {
+    "ticker": "OOMA",
+    "name": "Ooma, Inc.",
+    "pass_count": 3,
+    "date": "2026-12-02"
+  },
+  {
+    "ticker": "VSTS",
+    "name": "Vestis Corporation",
+    "pass_count": 3,
+    "date": "2026-12-02"
+  },
+  {
+    "ticker": "BOSC",
+    "name": "B.O.S. Better Online Solutions Ltd.",
+    "pass_count": 3,
+    "date": "2026-12-02"
+  },
+  {
+    "ticker": "NAT",
+    "name": "Nordic American Tankers Limited",
+    "pass_count": 3,
+    "date": "2026-12-02"
   }
 ]
