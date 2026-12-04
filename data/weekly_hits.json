@@ -196,5 +196,155 @@
     "name": "Nordic American Tankers Limited",
     "pass_count": 3,
     "date": "2026-12-03"
+  },
+  {
+    "ticker": "CHPT",
+    "name": "ChargePoint Holdings, Inc.",
+    "pass_count": 3,
+    "date": "2026-12-04"
+  },
+  {
+    "ticker": "DG",
+    "name": "Dollar General Corporation",
+    "pass_count": 3,
+    "date": "2026-12-04"
+  },
+  {
+    "ticker": "DXLG",
+    "name": "Destination XL Group, Inc.",
+    "pass_count": 3,
+    "date": "2026-12-04"
+  },
+  {
+    "ticker": "GCO",
+    "name": "Genesco Inc.",
+    "pass_count": 3,
+    "date": "2026-12-04"
+  },
+  {
+    "ticker": "GWRE",
+    "name": "Guidewire Software, Inc.",
+    "pass_count": 3,
+    "date": "2026-12-04"
+  },
+  {
+    "ticker": "PD",
+    "name": "PagerDuty, Inc.",
+    "pass_count": 3,
+    "date": "2026-12-04"
+  },
+  {
+    "ticker": "REX",
+    "name": "REX American Resources Corporation",
+    "pass_count": 3,
+    "date": "2026-12-04"
+  },
+  {
+    "ticker": "VSXY",
+    "name": "Victorias Secret & Co.",
+    "pass_count": 3,
+    "date": "2026-12-04"
+  },
+  {
+    "ticker": "WLTH",
+    "name": "Wealthfront Corporation",
+    "pass_count": 3,
+    "date": "2026-12-04"
+  },
+  {
+    "ticker": "AEO",
+    "name": "American Eagle Outfitters, Inc.",
+    "pass_count": 3,
+    "date": "2026-12-04"
+  },
+  {
+    "ticker": "AI",
+    "name": "C3.ai, Inc.",
+    "pass_count": 4,
+    "date": "2026-12-04"
+  },
+  {
+    "ticker": "BLBD",
+    "name": "Blue Bird Corporation",
+    "pass_count": 4,
+    "date": "2026-12-04"
+  },
+  {
+    "ticker": "DCI",
+    "name": "Donaldson Company, Inc.",
+    "pass_count": 3,
+    "date": "2026-12-04"
+  },
+  {
+    "ticker": "NTSK",
+    "name": "Netskope, Inc.",
+    "pass_count": 3,
+    "date": "2026-12-04"
+  },
+  {
+    "ticker": "SNOW",
+    "name": "Snowflake Inc.",
+    "pass_count": 3,
+    "date": "2026-12-04"
+  },
+  {
+    "ticker": "SY",
+    "name": "So-Young International Inc.",
+    "pass_count": 3,
+    "date": "2026-12-04"
+  },
+  {
+    "ticker": "TLYS",
+    "name": "Tilly's, Inc.",
+    "pass_count": 3,
+    "date": "2026-12-04"
+  },
+  {
+    "ticker": "WDH",
+    "name": "Waterdrop Inc.",
+    "pass_count": 3,
+    "date": "2026-12-04"
+  },
+  {
+    "ticker": "AMBR",
+    "name": "Amber International Holding Limited",
+    "pass_count": 3,
+    "date": "2026-12-04"
+  },
+  {
+    "ticker": "BOX",
+    "name": "Box, Inc.",
+    "pass_count": 3,
+    "date": "2026-12-04"
+  },
+  {
+    "ticker": "MDB",
+    "name": "MongoDB, Inc.",
+    "pass_count": 3,
+    "date": "2026-12-04"
+  },
+  {
+    "ticker": "MRVL",
+    "name": "Marvell Technology, Inc.",
+    "pass_count": 3,
+    "date": "2026-12-04"
+  },
+  {
+    "ticker": "OKTA",
+    "name": "Okta, Inc.",
+    "pass_count": 3,
+    "date": "2026-12-04"
+  },
+  {
+    "ticker": "OOMA",
+    "name": "Ooma, Inc.",
+    "pass_count": 3,
+    "date": "2026-12-04"
+  },
+  {
+    "ticker": "VSTS",
+    "name": "Vestis Corporation",
+    "pass_count": 3,
+    "date": "2026-12-04"
   }
 ]
