@@ -112,5 +112,65 @@
     "name": "Waterdrop Inc.",
     "pass_count": 3,
     "date": "2026-12-05"
+  },
+  {
+    "ticker": "CHPT",
+    "name": "ChargePoint Holdings, Inc.",
+    "pass_count": 3,
+    "date": "2026-12-06"
+  },
+  {
+    "ticker": "DG",
+    "name": "Dollar General Corporation",
+    "pass_count": 3,
+    "date": "2026-12-06"
+  },
+  {
+    "ticker": "DXLG",
+    "name": "Destination XL Group, Inc.",
+    "pass_count": 4,
+    "date": "2026-12-06"
+  },
+  {
+    "ticker": "GCO",
+    "name": "Genesco Inc.",
+    "pass_count": 3,
+    "date": "2026-12-06"
+  },
+  {
+    "ticker": "GWRE",
+    "name": "Guidewire Software, Inc.",
+    "pass_count": 3,
+    "date": "2026-12-06"
+  },
+  {
+    "ticker": "LE",
+    "name": "Lands' End, Inc.",
+    "pass_count": 3,
+    "date": "2026-12-06"
+  },
+  {
+    "ticker": "PD",
+    "name": "PagerDuty, Inc.",
+    "pass_count": 3,
+    "date": "2026-12-06"
+  },
+  {
+    "ticker": "REX",
+    "name": "REX American Resources Corporation",
+    "pass_count": 3,
+    "date": "2026-12-06"
+  },
+  {
+    "ticker": "VSXY",
+    "name": "Victorias Secret & Co.",
+    "pass_count": 3,
+    "date": "2026-12-06"
+  },
+  {
+    "ticker": "WLTH",
+    "name": "Wealthfront Corporation",
+    "pass_count": 3,
+    "date": "2026-12-06"
   }
 ]
