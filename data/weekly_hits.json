@@ -172,5 +172,17 @@
     "name": "Wealthfront Corporation",
     "pass_count": 3,
     "date": "2026-12-06"
+  },
+  {
+    "ticker": "ODC",
+    "name": "Oil-Dri Corporation of America",
+    "pass_count": 3,
+    "date": "2026-12-07"
+  },
+  {
+    "ticker": "SGU",
+    "name": "Star Group, L.P.",
+    "pass_count": 3,
+    "date": "2026-12-07"
   }
 ]
