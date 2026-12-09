@@ -214,5 +214,41 @@
     "name": "Star Group, L.P.",
     "pass_count": 3,
     "date": "2026-12-08"
+  },
+  {
+    "ticker": "ASO",
+    "name": "Academy Sports and Outdoors, Inc.",
+    "pass_count": 3,
+    "date": "2026-12-09"
+  },
+  {
+    "ticker": "BRC",
+    "name": "Brady Corporation",
+    "pass_count": 3,
+    "date": "2026-12-09"
+  },
+  {
+    "ticker": "MAMA",
+    "name": "Mama's Creations, Inc.",
+    "pass_count": 3,
+    "date": "2026-12-09"
+  },
+  {
+    "ticker": "OLLI",
+    "name": "Ollie's Bargain Outlet Holdings, Inc.",
+    "pass_count": 3,
+    "date": "2026-12-09"
+  },
+  {
+    "ticker": "ODC",
+    "name": "Oil-Dri Corporation of America",
+    "pass_count": 3,
+    "date": "2026-12-09"
+  },
+  {
+    "ticker": "SGU",
+    "name": "Star Group, L.P.",
+    "pass_count": 3,
+    "date": "2026-12-09"
   }
 ]
