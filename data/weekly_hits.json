@@ -250,5 +250,71 @@
     "name": "Star Group, L.P.",
     "pass_count": 3,
     "date": "2026-12-09"
+  },
+  {
+    "ticker": "ADBE",
+    "name": "Adobe Inc.",
+    "pass_count": 3,
+    "date": "2026-12-10"
+  },
+  {
+    "ticker": "CHWY",
+    "name": "Chewy, Inc.",
+    "pass_count": 3,
+    "date": "2026-12-10"
+  },
+  {
+    "ticker": "DAKT",
+    "name": "Daktronics, Inc.",
+    "pass_count": 4,
+    "date": "2026-12-10"
+  },
+  {
+    "ticker": "PLAB",
+    "name": "Photronics, Inc.",
+    "pass_count": 4,
+    "date": "2026-12-10"
+  },
+  {
+    "ticker": "ASO",
+    "name": "Academy Sports and Outdoors, Inc.",
+    "pass_count": 3,
+    "date": "2026-12-10"
+  },
+  {
+    "ticker": "BRC",
+    "name": "Brady Corporation",
+    "pass_count": 4,
+    "date": "2026-12-10"
+  },
+  {
+    "ticker": "MAMA",
+    "name": "Mama's Creations, Inc.",
+    "pass_count": 3,
+    "date": "2026-12-10"
+  },
+  {
+    "ticker": "OLLI",
+    "name": "Ollie's Bargain Outlet Holdings, Inc.",
+    "pass_count": 3,
+    "date": "2026-12-10"
+  },
+  {
+    "ticker": "WOOF",
+    "name": "Petco Health and Wellness Company, Inc.",
+    "pass_count": 4,
+    "date": "2026-12-10"
+  },
+  {
+    "ticker": "ODC",
+    "name": "Oil-Dri Corporation of America",
+    "pass_count": 3,
+    "date": "2026-12-10"
+  },
+  {
+    "ticker": "SGU",
+    "name": "Star Group, L.P.",
+    "pass_count": 3,
+    "date": "2026-12-10"
   }
 ]
