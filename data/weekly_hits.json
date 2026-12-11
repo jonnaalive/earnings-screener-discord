@@ -316,5 +316,71 @@
     "name": "Star Group, L.P.",
     "pass_count": 3,
     "date": "2026-12-10"
+  },
+  {
+    "ticker": "COST",
+    "name": "Costco Wholesale Corporation",
+    "pass_count": 3,
+    "date": "2026-12-11"
+  },
+  {
+    "ticker": "LOVE",
+    "name": "The Lovesac Company",
+    "pass_count": 3,
+    "date": "2026-12-11"
+  },
+  {
+    "ticker": "ADBE",
+    "name": "Adobe Inc.",
+    "pass_count": 3,
+    "date": "2026-12-11"
+  },
+  {
+    "ticker": "CHWY",
+    "name": "Chewy, Inc.",
+    "pass_count": 3,
+    "date": "2026-12-11"
+  },
+  {
+    "ticker": "DAKT",
+    "name": "Daktronics, Inc.",
+    "pass_count": 3,
+    "date": "2026-12-11"
+  },
+  {
+    "ticker": "PLAB",
+    "name": "Photronics, Inc.",
+    "pass_count": 4,
+    "date": "2026-12-11"
+  },
+  {
+    "ticker": "ASO",
+    "name": "Academy Sports and Outdoors, Inc.",
+    "pass_count": 3,
+    "date": "2026-12-11"
+  },
+  {
+    "ticker": "BRC",
+    "name": "Brady Corporation",
+    "pass_count": 3,
+    "date": "2026-12-11"
+  },
+  {
+    "ticker": "MAMA",
+    "name": "Mama's Creations, Inc.",
+    "pass_count": 3,
+    "date": "2026-12-11"
+  },
+  {
+    "ticker": "OLLI",
+    "name": "Ollie's Bargain Outlet Holdings, Inc.",
+    "pass_count": 3,
+    "date": "2026-12-11"
+  },
+  {
+    "ticker": "WOOF",
+    "name": "Petco Health and Wellness Company, Inc.",
+    "pass_count": 4,
+    "date": "2026-12-11"
   }
 ]
