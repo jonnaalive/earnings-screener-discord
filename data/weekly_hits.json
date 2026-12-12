@@ -382,5 +382,47 @@
     "name": "Petco Health and Wellness Company, Inc.",
     "pass_count": 4,
     "date": "2026-12-11"
+  },
+  {
+    "ticker": "COST",
+    "name": "Costco Wholesale Corporation",
+    "pass_count": 3,
+    "date": "2026-12-12"
+  },
+  {
+    "ticker": "LAKE",
+    "name": "Lakeland Industries, Inc.",
+    "pass_count": 3,
+    "date": "2026-12-12"
+  },
+  {
+    "ticker": "ADBE",
+    "name": "Adobe Inc.",
+    "pass_count": 3,
+    "date": "2026-12-12"
+  },
+  {
+    "ticker": "CHWY",
+    "name": "Chewy, Inc.",
+    "pass_count": 3,
+    "date": "2026-12-12"
+  },
+  {
+    "ticker": "CULP",
+    "name": "Culp, Inc.",
+    "pass_count": 3,
+    "date": "2026-12-12"
+  },
+  {
+    "ticker": "DAKT",
+    "name": "Daktronics, Inc.",
+    "pass_count": 4,
+    "date": "2026-12-12"
+  },
+  {
+    "ticker": "PLAB",
+    "name": "Photronics, Inc.",
+    "pass_count": 4,
+    "date": "2026-12-12"
   }
 ]
