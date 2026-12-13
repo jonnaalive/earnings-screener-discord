@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "ticker": "COST",
+    "name": "Costco Wholesale Corporation",
+    "pass_count": 3,
+    "date": "2026-12-13"
+  },
+  {
+    "ticker": "LAKE",
+    "name": "Lakeland Industries, Inc.",
+    "pass_count": 3,
+    "date": "2026-12-13"
+  }
+]
