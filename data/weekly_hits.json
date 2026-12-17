@@ -16,5 +16,17 @@
     "name": "Lennar Corporation",
     "pass_count": 3,
     "date": "2026-12-17"
+  },
+  {
+    "ticker": "FDS",
+    "name": "FactSet Research Systems Inc.",
+    "pass_count": 3,
+    "date": "2026-12-17"
+  },
+  {
+    "ticker": "MLKN",
+    "name": "MillerKnoll, Inc.",
+    "pass_count": 3,
+    "date": "2026-12-17"
   }
 ]
