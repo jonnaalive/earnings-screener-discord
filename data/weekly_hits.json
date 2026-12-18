@@ -28,5 +28,41 @@
     "name": "MillerKnoll, Inc.",
     "pass_count": 3,
     "date": "2026-12-17"
+  },
+  {
+    "ticker": "AVO",
+    "name": "Mission Produce, Inc.",
+    "pass_count": 3,
+    "date": "2026-12-18"
+  },
+  {
+    "ticker": "IA",
+    "name": "Innovative Aerosystems, Inc.",
+    "pass_count": 3,
+    "date": "2026-12-18"
+  },
+  {
+    "ticker": "MU",
+    "name": "Micron Technology, Inc.",
+    "pass_count": 3,
+    "date": "2026-12-18"
+  },
+  {
+    "ticker": "ABM",
+    "name": "ABM Industries Incorporated",
+    "pass_count": 3,
+    "date": "2026-12-18"
+  },
+  {
+    "ticker": "JBL",
+    "name": "Jabil Inc.",
+    "pass_count": 3,
+    "date": "2026-12-18"
+  },
+  {
+    "ticker": "LEN",
+    "name": "Lennar Corporation",
+    "pass_count": 3,
+    "date": "2026-12-18"
   }
 ]
