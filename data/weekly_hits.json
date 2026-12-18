@@ -64,5 +64,11 @@
     "name": "Lennar Corporation",
     "pass_count": 3,
     "date": "2026-12-18"
+  },
+  {
+    "ticker": "CCL",
+    "name": "Carnival Corporation Ltd.",
+    "pass_count": 3,
+    "date": "2026-12-18"
   }
 ]
