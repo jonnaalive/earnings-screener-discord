@@ -1,1 +1,44 @@
-[]
+[
+  {
+    "ticker": "CCL",
+    "name": "Carnival Corporation Ltd.",
+    "pass_count": 3,
+    "date": "2026-12-19"
+  },
+  {
+    "ticker": "AVO",
+    "name": "Mission Produce, Inc.",
+    "pass_count": 3,
+    "date": "2026-12-19"
+  },
+  {
+    "ticker": "IA",
+    "name": "Innovative Aerosystems, Inc.",
+    "pass_count": 3,
+    "date": "2026-12-19"
+  },
+  {
+    "ticker": "MU",
+    "name": "Micron Technology, Inc.",
+    "pass_count": 3,
+    "date": "2026-12-19"
+  },
+  {
+    "ticker": "JBL",
+    "name": "Jabil Inc.",
+    "pass_count": 3,
+    "date": "2026-12-19"
+  },
+  {
+    "ticker": "LEN",
+    "name": "Lennar Corporation",
+    "pass_count": 3,
+    "date": "2026-12-19"
+  },
+  {
+    "ticker": "MLKN",
+    "name": "MillerKnoll, Inc.",
+    "pass_count": 3,
+    "date": "2026-12-19"
+  }
+]
